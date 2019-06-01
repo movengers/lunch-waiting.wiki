@@ -15,4 +15,8 @@
 <li><a href="./Content#menu_board">Board</a></li>
 </ul>
 
+<h1><a href="./Technology">Technology</a></h1>
+<ul>
+
+</ul>
 
